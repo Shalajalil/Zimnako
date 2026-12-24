@@ -387,6 +387,10 @@ body,.sales,.statement,.contact,footer,.delivery-promise{background-color:var(--
   .hero h1{font-size:clamp(35px,9.2vw,40px)}
   .hero-foot-rule{display:none}
 }
+@media(max-width:650px){
+  .hero-foot{display:none}
+  .hero{padding-bottom:56px}
+}
 
 /* Compact quote form and consistent native date field sizing */
 .quote-form{padding:26px 28px}
