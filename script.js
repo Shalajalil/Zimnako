@@ -11,7 +11,7 @@ nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
 
 document.querySelector('#year').textContent = new Date().getFullYear();
 
-// Reveal each main section two seconds after it first enters the viewport.
+// Reveal each main section as soon as it enters the viewport.
 const pageSections = [...document.querySelectorAll('main > section')];
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 if (!reduceMotion && 'IntersectionObserver' in window) {
@@ -21,7 +21,7 @@ if (!reduceMotion && 'IntersectionObserver' in window) {
       if (!entry.isIntersecting || entry.target.dataset.revealQueued) return;
       entry.target.dataset.revealQueued = 'true';
       revealObserver.unobserve(entry.target);
-      window.setTimeout(() => entry.target.classList.add('is-visible'), 2000);
+      entry.target.classList.add('is-visible');
     });
   }, { threshold: 0.04, rootMargin: '0px 0px -8% 0px' });
   pageSections.forEach(section => revealObserver.observe(section));
