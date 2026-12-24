@@ -36,6 +36,40 @@ document.querySelectorAll('[data-contact-card]').forEach(card => {
   });
 });
 
+// Reveal sections once on scroll; keep the opening view and anchor navigation immediate.
+const revealSections = [...document.querySelectorAll('main > section')];
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (!prefersReducedMotion && 'IntersectionObserver' in window) {
+  const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      const section = entry.target;
+      if (!entry.isIntersecting || section.dataset.revealQueued) return;
+      section.dataset.revealQueued = 'true';
+      revealObserver.unobserve(section);
+      window.setTimeout(() => section.classList.add('is-visible'), 2000);
+    });
+  }, { threshold: 0.04, rootMargin: '0px 0px -6% 0px' });
+
+  revealSections.forEach(section => {
+    section.classList.add('scroll-reveal');
+    const bounds = section.getBoundingClientRect();
+    if (bounds.top < window.innerHeight && bounds.bottom > 0) {
+      section.classList.add('is-visible');
+    } else {
+      revealObserver.observe(section);
+    }
+  });
+
+  document.addEventListener('click', event => {
+    const anchor = event.target.closest('a[href^="#"]');
+    const card = event.target.closest('[data-contact-card]');
+    const targetId = anchor?.getAttribute('href') || (card ? '#kontakt' : null);
+    if (!targetId || targetId === '#') return;
+    const target = document.querySelector(targetId);
+    target?.closest('main > section')?.classList.add('is-visible');
+  });
+}
+
 document.querySelector('#quote-form').addEventListener('submit', event => {
   event.preventDefault();
   const form = event.currentTarget;
