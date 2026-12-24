@@ -46,7 +46,7 @@ if (!prefersReducedMotion && 'IntersectionObserver' in window) {
       if (!entry.isIntersecting || section.dataset.revealQueued) return;
       section.dataset.revealQueued = 'true';
       revealObserver.unobserve(section);
-      window.setTimeout(() => section.classList.add('is-visible'), 1000);
+      window.setTimeout(() => section.classList.add('is-visible'), 500);
     });
   }, { threshold: 0.04, rootMargin: '0px 0px -6% 0px' });
 
