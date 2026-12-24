@@ -387,3 +387,17 @@ body,.sales,.statement,.contact,footer,.delivery-promise{background-color:var(--
   .hero h1{font-size:clamp(35px,9.2vw,40px)}
   .hero-foot-rule{display:none}
 }
+
+/* Compact quote form and consistent native date field sizing */
+.quote-form{padding:26px 28px}
+.quote-form .form-title{padding-bottom:12px;margin-bottom:8px}
+.quote-form label{margin:9px 0 5px}
+.quote-form input,.quote-form select{min-height:46px;padding:10px 13px}
+.quote-form input[type="date"]{display:block;width:100%;min-width:0;max-width:100%;height:46px;box-sizing:border-box;font:inherit;font-variant-numeric:tabular-nums}
+.quote-form textarea{min-height:84px;padding:11px 13px}
+.quote-form .submit-button{min-height:50px;margin-top:16px}
+@media(max-width:650px){
+  .quote-form{padding:20px 14px}
+  .quote-form input[type="date"]{width:100%;min-width:0;max-width:100%;height:46px;font-size:16px}
+  .quote-form textarea{min-height:78px}
+}
