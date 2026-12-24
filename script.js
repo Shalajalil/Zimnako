@@ -11,28 +11,45 @@ nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
 
 document.querySelector('#year').textContent = new Date().getFullYear();
 
-// Reveal each main section as soon as it enters the viewport.
-const pageSections = [...document.querySelectorAll('main > section')];
-const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-if (!reduceMotion && 'IntersectionObserver' in window) {
-  pageSections.forEach(section => section.classList.add('reveal-section'));
-  const revealObserver = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (!entry.isIntersecting || entry.target.dataset.revealQueued) return;
-      entry.target.dataset.revealQueued = 'true';
-      revealObserver.unobserve(entry.target);
-      entry.target.classList.add('is-visible');
-    });
-  }, { threshold: 0.04, rootMargin: '0px 0px -8% 0px' });
-  pageSections.forEach(section => revealObserver.observe(section));
-}
+document.querySelectorAll('[data-contact-card]').forEach(card => {
+  const goToContact = () => {
+    window.location.hash = 'kontakt';
+    document.querySelector('#name').focus({ preventScroll: true });
+  };
+  card.addEventListener('click', event => {
+    if (event.target.closest('a')) return;
+    goToContact();
+  });
+  card.addEventListener('keydown', event => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      goToContact();
+    }
+  });
+});
 
 document.querySelector('#quote-form').addEventListener('submit', event => {
   event.preventDefault();
   const form = event.currentTarget;
-  const data = new FormData(form);
-  const subject = encodeURIComponent(`Biltransport: ${data.get('from')} til ${data.get('to')}`);
-  const body = encodeURIComponent(`Navn: ${data.get('name')}\nKontakt: ${data.get('contact')}\nHentes fra: ${data.get('from')}\nLeveres til: ${data.get('to')}\n\nOm bilen:\n${data.get('message') || 'Ikke oppgitt'}`);
-  window.location.href = `mailto:autobruktbil@outlook.com?subject=${subject}&body=${body}`;
-  document.querySelector('#form-note').textContent = 'E-postutkastet er klart. Send meldingen fra e-postprogrammet ditt.';
+  const submitButton = form.querySelector('[type="submit"]');
+  const formNote = document.querySelector('#form-note');
+  submitButton.disabled = true;
+  formNote.textContent = 'Sender forespørselen …';
+
+  fetch(form.action, {
+    method: 'POST',
+    body: new FormData(form),
+    headers: { Accept: 'application/json' }
+  })
+    .then(response => {
+      if (!response.ok) throw new Error('Form submission failed');
+      form.reset();
+      formNote.textContent = 'Takk! Forespørselen er sendt. Vi tar kontakt med deg.';
+    })
+    .catch(() => {
+      formNote.textContent = 'Forespørselen kunne ikke sendes nå. Prøv igjen eller ring oss på 485 09 054.';
+    })
+    .finally(() => {
+      submitButton.disabled = false;
+    });
 });
