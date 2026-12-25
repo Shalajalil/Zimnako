@@ -545,3 +545,6 @@ body,.sales,.statement,.contact,footer,.delivery-promise{background-color:var(--
 
 .offer-kicker{margin-bottom:6px}
 @media(max-width:760px){.offer-kicker{margin-bottom:6px}}
+
+.offer-card h2{margin-top:7px}
+@media(max-width:760px){.offer-card h2{margin-top:7px}}
