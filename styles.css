@@ -433,3 +433,13 @@ body,.sales,.statement,.contact,footer,.delivery-promise{background-color:var(--
 .area-callout{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center;background:#0b1528}.area-callout h2{margin:18px 0;font-size:clamp(35px,4.5vw,58px);line-height:1.05}.area-callout h2 em{color:var(--dark-yellow);font-style:normal}.area-callout p{max-width:460px;color:#c3ccda;line-height:1.75}.area-preview{display:grid;grid-template-columns:1fr 1fr;gap:12px}.area-preview a{display:flex;align-items:center;min-height:68px;padding:14px;border:1px solid #d7ae4538;border-radius:7px;color:#f4f5f7;text-decoration:none}.area-preview a:hover{border-color:var(--dark-yellow);color:var(--dark-yellow)}
 @media(max-width:760px){.local-hero{grid-template-columns:1fr;min-height:0;padding:58px 6%}.local-hero-art{display:none}.local-hero h1{font-size:clamp(43px,11vw,65px)}.local-hero-inner>p{font-size:15px}.local-content{grid-template-columns:1fr;gap:35px}.local-route{max-width:100%}.directory-grid{grid-template-columns:1fr}.area-callout{grid-template-columns:1fr;gap:28px}.local-back{flex-direction:column}.directory-hero{min-height:0}}
 @media(prefers-reduced-motion:reduce){.city-links a,.area-preview a{transition:none}}
+
+/* Compact inline city directory shared by the homepage and all local pages */
+.city-directory{padding:42px 8% 48px;background:#101d33;border-top:1px solid #ffffff0d}
+.city-directory-inner{max-width:1320px;margin:0 auto}
+.city-directory h2{margin:12px 0 20px;color:#f4f5f7;font:700 clamp(20px,2vw,26px)/1.25 Manrope,sans-serif;letter-spacing:-.025em}
+.city-directory-links{display:flex;flex-wrap:wrap;gap:8px 9px}
+.city-directory-links a{display:inline-flex;align-items:center;min-height:34px;padding:6px 11px;border:1px solid #d7ae4540;border-radius:4px;color:#e1e6ee;font-size:12px;line-height:1.25;text-decoration:none;transition:color .2s ease,border-color .2s ease,background-color .2s ease}
+.city-directory-links a:hover,.city-directory-links a:focus-visible{border-color:var(--dark-yellow);background:#d7ae4512;color:var(--dark-yellow);outline:none}
+@media(max-width:650px){.city-directory{padding:35px 18px 40px}.city-directory-links{gap:7px}.city-directory-links a{min-height:32px;padding:6px 9px;font-size:11px}}
+@media(prefers-reduced-motion:reduce){.city-directory-links a{transition:none}}
