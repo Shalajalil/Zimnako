@@ -548,3 +548,7 @@ body,.sales,.statement,.contact,footer,.delivery-promise{background-color:var(--
 
 .offer-card h2{margin-top:7px}
 @media(max-width:760px){.offer-card h2{margin-top:7px}}
+
+.offer-card{grid-template-areas:"kicker price copy" "title price button" "detail price note"}
+.offer-detail{grid-area:detail;align-self:start;margin:0;color:#c4cedb;font-size:10px;line-height:1.35}
+@media(max-width:760px){.offer-detail{align-self:center;margin-top:5px;font-size:10px;line-height:1.35}}
