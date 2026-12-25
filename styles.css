@@ -509,3 +509,14 @@ body,.sales,.statement,.contact,footer,.delivery-promise{background-color:var(--
 .offer-button:hover{background:#f0cc6d;border-color:#f0cc6d;color:#101c30}
 .offer-note{margin:13px 0 0;color:#c4cedb;font-size:12px;line-height:1.55}
 @media(max-width:650px){.offer-section{padding:24px 16px 30px}.offer-card{padding:30px 18px;border-radius:13px}.offer-kicker{font-size:9px;letter-spacing:.14em}.offer-price{margin-top:14px}.offer-button{width:min(100%,270px);min-height:49px;margin-top:19px}.offer-note{max-width:32ch;margin:12px auto 0;font-size:11px}}
+
+/* Compact homepage offer banner */
+.offer-section{padding:22px clamp(18px,5vw,72px) 28px}
+.offer-card{max-width:940px;padding:28px 24px 26px;border-radius:14px}
+.offer-kicker{margin-bottom:8px;font-size:10px}
+.offer-card h2{font-size:clamp(23px,2.7vw,32px)}
+.offer-price{margin:10px 0 5px;font-size:clamp(38px,4.8vw,54px)}
+.offer-copy{font-size:15px}
+.offer-button{min-height:46px;margin-top:16px;padding-inline:21px;font-size:13px}
+.offer-note{margin-top:9px;font-size:11px}
+@media(max-width:650px){.offer-section{padding:16px 15px 22px}.offer-card{padding:23px 16px 20px;border-radius:11px}.offer-card h2{font-size:24px}.offer-price{font-size:42px}.offer-button{min-height:44px;margin-top:14px}.offer-note{font-size:10px}}
