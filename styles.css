@@ -552,3 +552,9 @@ body,.sales,.statement,.contact,footer,.delivery-promise{background-color:var(--
 .offer-card{grid-template-areas:"kicker price copy" "title price button" "detail price note"}
 .offer-detail{grid-area:detail;align-self:start;margin:0;color:#c4cedb;font-size:10px;line-height:1.35}
 @media(max-width:760px){.offer-detail{align-self:center;margin-top:5px;font-size:10px;line-height:1.35}}
+
+.offer-card{grid-template-areas:"kicker price button" "title copy note" "detail copy note"}
+.offer-price{align-self:end}
+.offer-copy{align-self:start;margin-top:2px}
+.offer-note{align-self:start}
+@media(max-width:760px){.offer-card{grid-template-areas:none}.offer-price{align-self:center}.offer-copy{align-self:center;margin-top:0}.offer-note{align-self:center}}
