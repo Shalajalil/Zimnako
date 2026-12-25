@@ -478,3 +478,8 @@ body,.sales,.statement,.contact,footer,.delivery-promise{background-color:var(--
 .footer-copy .footer-legal{display:flex;align-items:center;gap:10px;color:#aeb8c7}
 .footer-copy .footer-copyright{padding-left:10px;border-left:1px solid #ffffff30;color:#aeb8c7}
 @media(max-width:650px){.footer-copy{align-items:flex-start;gap:4px}.footer-copy .footer-legal{flex-wrap:wrap;gap:7px}.footer-copy .footer-copyright{padding-left:7px}}
+
+/* Place the service introduction beneath its heading, above the cards */
+.services .section-head{margin-bottom:14px}
+.services-intro{max-width:740px;margin:0 0 32px;color:#c3ccda;font-size:15px;line-height:1.75}
+@media(max-width:650px){.services .section-head{margin-bottom:12px}.services-intro{margin-bottom:24px;font-size:14px;line-height:1.7}}
