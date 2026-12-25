@@ -497,3 +497,15 @@ body,.sales,.statement,.contact,footer,.delivery-promise{background-color:var(--
 /* Reveal sections as soon as they enter view; keep the fade subtle */
 .scroll-reveal{opacity:0;transform:translateY(12px);transition:opacity .48s ease,transform .48s cubic-bezier(.2,.7,.2,1)}
 .scroll-reveal.is-visible{opacity:1;transform:translateY(0)}
+
+/* Homepage short-distance transport offer */
+.offer-section{padding:clamp(30px,5vw,64px) clamp(18px,6vw,90px);background:#0b1528}
+.offer-card{max-width:1120px;margin:0 auto;padding:clamp(30px,5vw,58px) 24px;border:1px solid #e8bd5255;border-radius:18px;background:#101c30;text-align:center;box-shadow:0 18px 55px #0003}
+.offer-kicker{margin:0 0 12px;color:#e8bd52;font-size:11px;font-weight:700;letter-spacing:.16em}
+.offer-card h2{margin:0;color:#fff;font-size:clamp(26px,3.2vw,40px);line-height:1.2;letter-spacing:-.035em}
+.offer-price{margin:16px 0 8px;color:#e8bd52;font:800 clamp(42px,6vw,68px)/1.05 var(--display);letter-spacing:-.05em}
+.offer-copy{margin:0;color:#f4f6fa;font-size:clamp(15px,1.6vw,18px);line-height:1.6}
+.offer-button{justify-content:center;min-height:52px;margin-top:23px;padding:0 25px;border-radius:7px;background:#e8bd52;border-color:#e8bd52;color:#101c30;font-size:14px}
+.offer-button:hover{background:#f0cc6d;border-color:#f0cc6d;color:#101c30}
+.offer-note{margin:13px 0 0;color:#c4cedb;font-size:12px;line-height:1.55}
+@media(max-width:650px){.offer-section{padding:24px 16px 30px}.offer-card{padding:30px 18px;border-radius:13px}.offer-kicker{font-size:9px;letter-spacing:.14em}.offer-price{margin-top:14px}.offer-button{width:min(100%,270px);min-height:49px;margin-top:19px}.offer-note{max-width:32ch;margin:12px auto 0;font-size:11px}}
