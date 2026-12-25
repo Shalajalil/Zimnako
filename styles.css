@@ -568,3 +568,16 @@ body,.sales,.statement,.contact,footer,.delivery-promise{background-color:var(--
 .offer-kicker{transform:translateY(-8px)}
 
 .offer-card h2{transform:translateY(-7px)}
+
+/* Align offer heading, price and action as balanced columns */
+.offer-card{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);grid-template-areas:none;align-items:center;gap:16px 26px;padding:14px 22px;text-align:left}
+.offer-heading{grid-column:1;display:flex;flex-direction:column;gap:7px;transform:translateY(-3px)}
+.offer-heading .offer-kicker{margin:0;transform:none}
+.offer-heading h2{margin:0;transform:none}
+.offer-price-block{grid-column:2;padding:0 23px;border-left:1px solid #e8bd5244;border-right:1px solid #e8bd5244;text-align:center}
+.offer-price-block .offer-price{margin:0;padding:0;border:0;font-size:40px}
+.offer-price-block .offer-copy{margin:5px 0 0;text-align:center}
+.offer-action{grid-column:3;display:flex;flex-direction:column;align-items:center;gap:7px}
+.offer-action .offer-button{margin:0}
+.offer-action .offer-note{margin:0;text-align:center}
+@media(max-width:760px){.offer-card{display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 14px 12px;text-align:center}.offer-heading{align-items:center;gap:5px;transform:none}.offer-heading h2{font-size:19px}.offer-price-block{padding:0;border:0}.offer-price-block .offer-price{font-size:32px}.offer-price-block .offer-copy{margin-top:2px;font-size:11px}.offer-action{gap:5px}.offer-action .offer-button{min-height:34px;margin-top:3px}.offer-action .offer-note{font-size:9px}}
