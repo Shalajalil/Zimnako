@@ -483,3 +483,17 @@ body,.sales,.statement,.contact,footer,.delivery-promise{background-color:var(--
 .services .section-head{margin-bottom:14px}
 .services-intro{max-width:740px;margin:0 0 32px;color:#c3ccda;font-size:15px;line-height:1.75}
 @media(max-width:650px){.services .section-head{margin-bottom:12px}.services-intro{margin-bottom:24px;font-size:14px;line-height:1.7}}
+
+/* Slightly brighter images, clearer copy and more depth between sections */
+.hero-image{filter:saturate(.82) brightness(.98) contrast(1.01)}
+.trust-strip{background-color:#101d33}
+.services{background-color:#0d192d}
+.process{background-color:#12213a}
+.faq{background-color:#0b172a}
+.hero-copy,.section-head>p,.services-intro,.card-body p,.step p,.faq-item p,.contact-copy>p,.promise-content>p,.trust-item small,.footer-center,.form-note,.local-copy p,.directory-intro>p{color:#d3dce9}
+.local-hero-inner>p{color:#dce3ed}
+.city-directory-intro{color:#d0d9e6}
+
+/* Reveal sections as soon as they enter view; keep the fade subtle */
+.scroll-reveal{opacity:0;transform:translateY(12px);transition:opacity .48s ease,transform .48s cubic-bezier(.2,.7,.2,1)}
+.scroll-reveal.is-visible{opacity:1;transform:translateY(0)}
