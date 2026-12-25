@@ -558,3 +558,6 @@ body,.sales,.statement,.contact,footer,.delivery-promise{background-color:var(--
 .offer-copy{align-self:start;margin-top:2px}
 .offer-note{align-self:start}
 @media(max-width:760px){.offer-card{grid-template-areas:none}.offer-price{align-self:center}.offer-copy{align-self:center;margin-top:0}.offer-note{align-self:center}}
+
+.offer-kicker{font-size:10px;letter-spacing:.14em}
+@media(max-width:760px){.offer-kicker{font-size:9px}}
