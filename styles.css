@@ -620,3 +620,6 @@ body,.sales,.statement,.contact,footer,.delivery-promise{background-color:var(--
 .offer-support{grid-area:support;display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:16px;padding-top:8px;border-top:1px solid #ffffff16}
 .offer-support .offer-copy,.offer-support .offer-note{margin:0;color:#d3dce9;font-size:11px;font-weight:500;line-height:1.4;letter-spacing:normal;text-align:center}
 @media(max-width:760px){.offer-card{display:flex;flex-direction:column;gap:7px;padding:12px 13px 10px}.offer-heading{align-items:center;gap:5px}.offer-heading h2{text-align:center;font-size:19px}.offer-card>.offer-price{padding:0;border:0;font-size:30px}.offer-card>.offer-button{min-height:33px;padding-inline:15px}.offer-support{width:100%;grid-template-columns:1fr 1fr;align-items:start;gap:8px;padding-top:7px}.offer-support .offer-copy,.offer-support .offer-note{font-size:10px;line-height:1.35}}
+
+.offer-support{grid-template-columns:1fr;gap:5px;width:100%}
+.offer-support .offer-copy,.offer-support .offer-note{grid-column:1;width:100%;text-align:center}
