@@ -628,3 +628,11 @@ body,.sales,.statement,.contact,footer,.delivery-promise{background-color:var(--
 .offer-support .offer-copy,.offer-support .offer-note{line-height:1.5}
 
 .offer-support .offer-copy,.offer-support .offer-note{grid-area:auto;grid-column:1;position:static}
+
+/* Clearer, still restrained contrast between navy site sections */
+.trust-strip{background-color:#152641}
+.services{background-color:#0d192d}
+.process{background-color:#10203a}
+.faq{background-color:#0b1528}
+.contact{background-color:#101c30}
+.service-card{background-color:#172842}
