@@ -626,3 +626,5 @@ body,.sales,.statement,.contact,footer,.delivery-promise{background-color:var(--
 
 .offer-support{gap:12px}
 .offer-support .offer-copy,.offer-support .offer-note{line-height:1.5}
+
+.offer-support .offer-copy,.offer-support .offer-note{grid-area:auto;grid-column:1;position:static}
