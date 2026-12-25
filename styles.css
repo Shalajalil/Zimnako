@@ -561,3 +561,6 @@ body,.sales,.statement,.contact,footer,.delivery-promise{background-color:var(--
 
 .offer-kicker{font-size:10px;letter-spacing:.14em}
 @media(max-width:760px){.offer-kicker{font-size:9px}}
+
+.offer-kicker{font-size:12px;letter-spacing:.15em}
+@media(max-width:760px){.offer-kicker{font-size:10px}}
