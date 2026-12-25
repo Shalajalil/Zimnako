@@ -1,17 +1,18 @@
 const menuButton = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.nav');
-menuButton.addEventListener('click', () => {
+if (menuButton && nav) menuButton.addEventListener('click', () => {
   const isOpen = nav.classList.toggle('open');
   menuButton.setAttribute('aria-expanded', String(isOpen));
   menuButton.setAttribute('aria-label', isOpen ? 'Lukk meny' : 'Åpne meny');
 });
-nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+if (menuButton && nav) nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
   nav.classList.remove('open');
   menuButton.setAttribute('aria-expanded', 'false');
   menuButton.setAttribute('aria-label', 'Åpne meny');
 }));
 
-document.querySelector('#year').textContent = new Date().getFullYear();
+const year = document.querySelector('#year');
+if (year) year.textContent = new Date().getFullYear();
 
 const desiredDate = document.querySelector('#desired-date');
 if (desiredDate) {
@@ -70,7 +71,8 @@ if (!prefersReducedMotion && 'IntersectionObserver' in window) {
   });
 }
 
-document.querySelector('#quote-form').addEventListener('submit', event => {
+const quoteForm = document.querySelector('#quote-form');
+if (quoteForm) quoteForm.addEventListener('submit', event => {
   event.preventDefault();
   const form = event.currentTarget;
   const contactField = form.querySelector('[name="contact"]');
@@ -106,6 +108,7 @@ document.querySelector('#quote-form').addEventListener('submit', event => {
     });
 });
 
-document.querySelector('#contact-method').addEventListener('input', event => {
+const contactMethod = document.querySelector('#contact-method');
+if (contactMethod) contactMethod.addEventListener('input', event => {
   event.currentTarget.setCustomValidity('');
 });
