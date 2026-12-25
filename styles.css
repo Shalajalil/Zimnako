@@ -587,3 +587,5 @@ body,.sales,.statement,.contact,footer,.delivery-promise{background-color:var(--
 .offer-card .offer-heading>.offer-kicker{margin:0 0 7px}
 .offer-card .offer-heading>#offer-title{margin:0}
 @media(max-width:760px){.offer-card .offer-heading{align-items:center;text-align:center}.offer-card .offer-heading>.offer-kicker,.offer-card .offer-heading>#offer-title{text-align:center}}
+
+.offer-action .offer-note{font-weight:500}
