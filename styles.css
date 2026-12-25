@@ -623,3 +623,6 @@ body,.sales,.statement,.contact,footer,.delivery-promise{background-color:var(--
 
 .offer-support{grid-template-columns:1fr;gap:5px;width:100%}
 .offer-support .offer-copy,.offer-support .offer-note{grid-column:1;width:100%;text-align:center}
+
+.offer-support{gap:12px}
+.offer-support .offer-copy,.offer-support .offer-note{line-height:1.5}
