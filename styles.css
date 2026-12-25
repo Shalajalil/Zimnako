@@ -593,3 +593,8 @@ body,.sales,.statement,.contact,footer,.delivery-promise{background-color:var(--
 .offer-price-block .offer-copy,.offer-action .offer-note{margin:0;color:#d3dce9;font-size:11px;font-weight:500;line-height:1.4;letter-spacing:normal}
 .offer-price-block .offer-copy{margin-top:5px}
 @media(max-width:760px){.offer-price-block .offer-copy,.offer-action .offer-note{font-size:11px;line-height:1.4}.offer-price-block .offer-copy{margin-top:2px}}
+
+.offer-action .offer-button{min-height:39px;padding:0 20px;border:1px solid #f1d477;border-radius:7px;background:#e8bd52;color:#101c30;font-size:12px;font-weight:700;box-shadow:0 4px 14px #0003;transition:background-color .2s ease,box-shadow .2s ease,transform .2s ease}
+.offer-action .offer-button:hover{transform:translateY(-1px);background:#f0cc6b;border-color:#f5d982;box-shadow:0 7px 18px #0004;color:#101c30}
+.offer-action .offer-button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media(max-width:760px){.offer-action .offer-button{min-height:38px;padding-inline:18px}}
